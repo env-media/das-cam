@@ -4,7 +4,7 @@ title: Das Cam Privacy Policy
 
 # Das Cam Privacy Policy
 
-Effective date: November 11, 2026
+Effective date: December 1, 2026
 
 ## Who We Are
 
@@ -19,8 +19,9 @@ For any question or request about your data, write to contact@env-media.com.
   websites. We do not sell your data or share it with advertisers.
 - Das Cam sends usage analytics to PostHog, stored in the EU. In the European Economic Area, the UK, Switzerland, and
   China, no analytics are sent unless you turn them on (how the app tells where you are is explained below).
-  Elsewhere, basic usage analytics, including how warm your device runs, are always on, and the optional device
-  diagnostics can be turned off.
+  Elsewhere, basic usage analytics, including how warm your device runs, are on by default, and you can turn them
+  off at any time in *Settings > Privacy and Diagnostics*; with them off, no analytics are sent. The controls for
+  earlier versions are described under "Your Region Decides the Defaults".
 - A problem report is sent only after you have reviewed it and tapped *Send*. It goes to Sentry, stored in the EU,
   and we delete it once its problem is fixed, within 90 days at most. No AI tool reads a report from an App Store
   user or an external tester.
@@ -125,18 +126,25 @@ A second kind of analytics describes your devices and their surroundings rather 
 
 ### Your Region Decides the Defaults
 
+In build 7021 and later:
+
 | Where you are | Usage analytics | Device diagnostics |
 |---|---|---|
 | EEA, UK, Switzerland, China | Off until you turn it on | Off until you turn it on |
-| Everywhere else | Always on, from the first launch; no switch | On; you can turn it off |
+| Everywhere else | On by default, from the first launch; you can turn it off at any time | On; you can turn it off |
+
+In earlier versions, outside the EEA, the UK, Switzerland, and China, basic usage analytics are always on without an
+off switch; optional device diagnostics can be turned off. Update Das Cam to use the controls described below.
 
 You make your choice on the first-run screen. In the EEA, the UK, Switzerland, and China it asks you one question,
 whether to share anonymous usage data, with two buttons of equal weight, *Share* and *Don't Share*; nothing is chosen for
 you, *Don't Share* sends nothing, and device diagnostics are sent only if you also turn on their switch. You can change
-your choice later in Das Cam's *Settings*, in the *Privacy*
-section: *Share Anonymous Usage Data* (shown only where usage analytics need your permission) and
-*Share Device Diagnostics* (shown everywhere). Turning a switch off takes effect at once, and events of that kind that have not been
-sent yet are deleted from your device. Without a connection, events wait on your device until they can be sent.
+your choice later in Das Cam's *Settings*, in the *Privacy and Diagnostics*
+section, which stays closed until you tap its title (searching Settings for "usage data" also finds it). It holds two
+switches, both shown everywhere: *Share Anonymous Usage Data* and *Share Device Diagnostics*. Outside the EEA, the UK,
+Switzerland, and China, turning off *Share Anonymous Usage Data* stops all analytics, device diagnostics included.
+Turning a switch off takes effect at once, and events of that kind that have not been sent yet are deleted from your
+device. Without a connection, events wait on your device until they can be sent.
 
 ### How Das Cam Knows Which Rules Apply
 
@@ -228,8 +236,11 @@ Das Cam can pair two devices so that one (the Controller) can see and control th
 
 ## Purchases
 
-Das Cam Premium is sold through the App Store as a monthly or yearly auto-renewing subscription, with a free 14-day
-trial. Apple handles payment. We never see your name, Apple ID, or payment details: the app reads your purchases from
+When available to you, a free one-time App Store purchase gives the number of Premium trial days shown in the app.
+This standalone trial ends without a charge or renewal. Monthly and annual Premium subscriptions are separate
+purchases and renew automatically unless you cancel. If a subscription includes an introductory offer, Apple shows
+its length and recurring price before you confirm. The subscription and any introductory offer start when you
+confirm the subscription. Apple handles payment. We never see your name, Apple ID, or payment details: the app reads your purchases from
 Apple and keeps only their status and dates, on your device (see above). Purchase events are also part of
 usage analytics (see above). The Terms of Use are Apple's standard licence agreement:
 <https://www.apple.com/legal/internet-services/itunes/dev/stdeula/>.
@@ -287,22 +298,26 @@ Clauses, with the UK's addendum and the adjustments for Switzerland.
 
 ## Your Choices and Rights
 
-- **Analytics switches:** *Settings > Privacy* (see "Your Region Decides the Defaults").
+- **Analytics switches:** *Settings > Privacy and Diagnostics* (see "Your Region Decides the Defaults").
 - **Location in clips:** *Settings > Embed Location in Clips*, or iOS
   *Settings > Privacy & Security > Location Services > Das Cam*.
 - **Problem reports** are sent only when you tap *Send*. A report waiting to be sent can be deleted at the top of
   *Report a Problem*.
 - **Deleting Das Cam** stops all collection.
 - **Requests:** write to contact@env-media.com to ask for a copy of your data, to correct or delete it, to object to
-  how it is used, or to withdraw your consent. Analytics are tied only to a random installation ID that the app does
-  not show you, so we cannot tell which records are yours, and usually cannot find them on request. Turning the switch
-  off, where there is one, or deleting the app stops further collection. For a problem report, tell us roughly when
+  how it is used, or to withdraw your consent. Analytics are tied only to a random installation ID. When Developer
+  Tools is available to you, *Copy anonymous install ID*, under *Anonymous analytics*, copies the existing ID to your
+  clipboard only when you choose that action. The app does not automatically copy it or include it in exported logs
+  or problem reports. You can share that ID with your request so we can match your installation's records; without
+  it, we usually cannot tell which analytics records are yours. Turning the switches off stops further analytics
+  transmission; deleting the app stops its collection. For a problem report, tell us roughly when
   you sent it and what it said, and we will find it and delete it.
 - If you are in the EEA, the UK, or Switzerland, you can also complain to your data protection authority.
 
 ## Legal Bases (EEA, UK, and Switzerland)
 
-- Usage analytics and device diagnostics: your consent, which you can withdraw at any time in *Settings > Privacy*.
+- Usage analytics and device diagnostics: your consent, which you can withdraw at any time in
+  *Settings > Privacy and Diagnostics*.
 - Problem reports: your request that we look into a problem.
 - The country request to Cloudflare: our legitimate interest in showing each person the privacy choices that apply
   where they are. Consent cannot come first, because this check is what decides which consent rules apply. The app
