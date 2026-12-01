@@ -240,9 +240,14 @@ When available to you, a free one-time App Store purchase gives the number of Pr
 This standalone trial ends without a charge or renewal. Monthly and annual Premium subscriptions are separate
 purchases and renew automatically unless you cancel. If a subscription includes an introductory offer, Apple shows
 its length and recurring price before you confirm. The subscription and any introductory offer start when you
-confirm the subscription. Apple handles payment. We never see your name, Apple ID, or payment details: the app reads your purchases from
-Apple and keeps only their status and dates, on your device (see above). Purchase events are also part of
-usage analytics (see above). The Terms of Use are Apple's standard licence agreement:
+confirm the subscription.
+
+Apple handles payment. Apple does not give us your name, Apple Account details, or payment details. On your device,
+Das Cam keeps the purchased product, purchase and expiration dates, transaction identifiers
+(including the original transaction identifier), and information about refunds or revoked purchases. This information
+lets the app remember your Premium access and remaining standalone trial days, including when offline or restoring
+purchases. The transaction identifiers stay on your device and are never included in analytics. Purchase events,
+including the product and trial status, are part of usage analytics (see above). The Terms of Use are Apple's standard licence agreement:
 <https://www.apple.com/legal/internet-services/itunes/dev/stdeula/>.
 
 ## Checking for a Newer Version
