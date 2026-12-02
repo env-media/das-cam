@@ -1,8 +1,531 @@
 {
-  "schema": 1,
+  "schema": 2,
+  "channel": "testflight",
+  "bundleID": "net.env-media.DSC",
   "version": "1.0",
   "build": 7003,
   "minimumOS": "17.4",
   "inReview": null,
-  "updated": "2026-12-01T21:34:05Z"
+  "updated": "2026-12-02T01:20:30Z",
+  "eligibility": {
+    "source": "app-store-connect",
+    "external": true,
+    "buildMinimumOS": "17.4",
+    "bundleMinimumOS": "17.4",
+    "expiresAt": "2027-02-27T04:42:33Z",
+    "supportedArchitectures": [
+      "arm64"
+    ],
+    "requiredCapabilities": [
+      "arm64"
+    ],
+    "variantsComplete": true,
+    "variantCount": 126,
+    "variants": [
+      {
+        "deviceModel": "Universal",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad14,11",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPhone13,4",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad14,10",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPhone13,3",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPhone13,2",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPhone13,1",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad8,12",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad8,11",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad8,10",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPhone17,4",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad14,6-A",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPhone17,3",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPhone17,2",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPhone17,1",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad14,6-B",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPhone17,5",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad16,6-B",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad7,6",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad7,5",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad7,4",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad16,6-A",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad7,3",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad7,2",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad7,1",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad17,4-A",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad17,4-B",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad14,8",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad14,9",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad14,1",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad14,2",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPhone12,1",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPhone16,1",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPhone12,5",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPhone12,3",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad7,12",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPhone12,8",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad14,3-A",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad14,3-B",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPhone16,2",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad8,5",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad8,4",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad8,3",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad11,1",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad8,2",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad8,1",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad16,3-A",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad16,3-B",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad8,9",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad8,8",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad8,7",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad8,6",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad7,11",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad19,2",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad15,6",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad17,1-A",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad15,7",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad17,1-B",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad15,8",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad11,6",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad15,3",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad11,7",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad15,4",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad19,1",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad15,5",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad11,2",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad11,3",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad11,4",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPhone11,2",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPhone15,2",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPhone11,6",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPhone11,4",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPhone19,7",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad14,4-B",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPhone19,2",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPhone15,5",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPhone11,8",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPhone15,4",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad14,4-A",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPhone15,3",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPhone19,4",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPhone19,3",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad16,4-B",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad16,4-A",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad13,10",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad16,9",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad17,2-A",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad16,8",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad17,2-B",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad16,1",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad16,2",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad12,1",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad12,2",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad16,10",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad16,11",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPhone14,3",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPhone14,2",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad13,19",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad14,5-A",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPhone18,3",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPhone14,7",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad14,5-B",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPhone14,6",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPhone18,2",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad13,11",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPhone18,1",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPhone14,5",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPhone14,4",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad13,17",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad13,18",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPhone18,5",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad13,16",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPhone18,4",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPhone14,8",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad16,5-A",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad16,5-B",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad17,3-B",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad13,8",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad13,9",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad17,3-A",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad13,4",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad13,5",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad13,6",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad13,7",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad13,1",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPad13,2",
+        "osVersion": "Universal"
+      }
+    ]
+  }
 }
