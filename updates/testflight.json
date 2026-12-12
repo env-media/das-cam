@@ -2,17 +2,17 @@
   "schema": 2,
   "channel": "testflight",
   "bundleID": "net.env-media.DSC",
-  "version": "1.0",
-  "build": 7003,
+  "version": "1.1",
+  "build": 7925,
   "minimumOS": "17.4",
   "inReview": null,
-  "updated": "2026-12-02T01:20:30Z",
+  "updated": "2026-12-12T00:18:40Z",
   "eligibility": {
     "source": "app-store-connect",
     "external": true,
     "buildMinimumOS": "17.4",
     "bundleMinimumOS": "17.4",
-    "expiresAt": "2027-02-27T04:42:33Z",
+    "expiresAt": "2027-03-09T17:41:29Z",
     "supportedArchitectures": [
       "arm64"
     ],
@@ -91,11 +91,11 @@
         "osVersion": "Universal"
       },
       {
-        "deviceModel": "iPad16,6-B",
+        "deviceModel": "iPad7,6",
         "osVersion": "Universal"
       },
       {
-        "deviceModel": "iPad7,6",
+        "deviceModel": "iPad16,6-B",
         "osVersion": "Universal"
       },
       {
@@ -107,11 +107,11 @@
         "osVersion": "Universal"
       },
       {
-        "deviceModel": "iPad16,6-A",
+        "deviceModel": "iPad7,3",
         "osVersion": "Universal"
       },
       {
-        "deviceModel": "iPad7,3",
+        "deviceModel": "iPad16,6-A",
         "osVersion": "Universal"
       },
       {
@@ -203,11 +203,11 @@
         "osVersion": "Universal"
       },
       {
-        "deviceModel": "iPad8,1",
+        "deviceModel": "iPad16,3-A",
         "osVersion": "Universal"
       },
       {
-        "deviceModel": "iPad16,3-A",
+        "deviceModel": "iPad8,1",
         "osVersion": "Universal"
       },
       {
@@ -263,11 +263,11 @@
         "osVersion": "Universal"
       },
       {
-        "deviceModel": "iPad15,3",
+        "deviceModel": "iPad11,7",
         "osVersion": "Universal"
       },
       {
-        "deviceModel": "iPad11,7",
+        "deviceModel": "iPad15,3",
         "osVersion": "Universal"
       },
       {
@@ -355,11 +355,11 @@
         "osVersion": "Universal"
       },
       {
-        "deviceModel": "iPad16,4-A",
+        "deviceModel": "iPad13,10",
         "osVersion": "Universal"
       },
       {
-        "deviceModel": "iPad13,10",
+        "deviceModel": "iPad16,4-A",
         "osVersion": "Universal"
       },
       {
