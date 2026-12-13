@@ -5,8 +5,8 @@
   "version": "1.1",
   "build": 7925,
   "minimumOS": "17.4",
-  "inReview": null,
-  "updated": "2026-12-12T00:18:40Z",
+  "inReview": 8438,
+  "updated": "2026-12-13T19:53:57Z",
   "eligibility": {
     "source": "app-store-connect",
     "external": true,
