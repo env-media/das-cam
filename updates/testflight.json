@@ -2,17 +2,17 @@
   "schema": 2,
   "channel": "testflight",
   "bundleID": "net.env-media.DSC",
-  "version": "1.1",
-  "build": 8438,
+  "version": "1.1.1",
+  "build": 9067,
   "minimumOS": "17.4",
   "inReview": 8438,
-  "updated": "2026-12-14T03:25:45Z",
+  "updated": "2026-12-26T09:30:08Z",
   "eligibility": {
     "source": "app-store-connect",
     "external": true,
     "buildMinimumOS": "17.4",
     "bundleMinimumOS": "17.4",
-    "expiresAt": "2027-03-13T13:14:34Z",
+    "expiresAt": "2027-03-24T02:38:06Z",
     "supportedArchitectures": [
       "arm64"
     ],
@@ -67,11 +67,11 @@
         "osVersion": "Universal"
       },
       {
-        "deviceModel": "iPhone17,3",
+        "deviceModel": "iPad14,6-A",
         "osVersion": "Universal"
       },
       {
-        "deviceModel": "iPad14,6-A",
+        "deviceModel": "iPhone17,3",
         "osVersion": "Universal"
       },
       {
@@ -299,11 +299,11 @@
         "osVersion": "Universal"
       },
       {
-        "deviceModel": "iPhone11,6",
+        "deviceModel": "iPhone15,2",
         "osVersion": "Universal"
       },
       {
-        "deviceModel": "iPhone15,2",
+        "deviceModel": "iPhone11,6",
         "osVersion": "Universal"
       },
       {
@@ -315,11 +315,11 @@
         "osVersion": "Universal"
       },
       {
-        "deviceModel": "iPhone19,2",
+        "deviceModel": "iPad14,4-B",
         "osVersion": "Universal"
       },
       {
-        "deviceModel": "iPad14,4-B",
+        "deviceModel": "iPhone19,2",
         "osVersion": "Universal"
       },
       {
@@ -415,19 +415,15 @@
         "osVersion": "Universal"
       },
       {
-        "deviceModel": "iPhone18,3",
-        "osVersion": "Universal"
-      },
-      {
         "deviceModel": "iPad14,5-A",
         "osVersion": "Universal"
       },
       {
-        "deviceModel": "iPhone14,7",
+        "deviceModel": "iPhone18,3",
         "osVersion": "Universal"
       },
       {
-        "deviceModel": "iPhone18,2",
+        "deviceModel": "iPhone14,7",
         "osVersion": "Universal"
       },
       {
@@ -439,11 +435,15 @@
         "osVersion": "Universal"
       },
       {
-        "deviceModel": "iPhone18,1",
+        "deviceModel": "iPhone18,2",
         "osVersion": "Universal"
       },
       {
         "deviceModel": "iPad13,11",
+        "osVersion": "Universal"
+      },
+      {
+        "deviceModel": "iPhone18,1",
         "osVersion": "Universal"
       },
       {
@@ -467,11 +467,11 @@
         "osVersion": "Universal"
       },
       {
-        "deviceModel": "iPhone18,4",
+        "deviceModel": "iPad13,16",
         "osVersion": "Universal"
       },
       {
-        "deviceModel": "iPad13,16",
+        "deviceModel": "iPhone18,4",
         "osVersion": "Universal"
       },
       {
